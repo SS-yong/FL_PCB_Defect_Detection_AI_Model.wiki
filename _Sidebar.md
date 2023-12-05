@@ -3,6 +3,6 @@ Home
   + [서류평가 결과](https://github.com/SS-yong/FL_PCB_Defect_Detection_AI_Model/wiki/%EC%84%9C%EB%A5%98%ED%8F%89%EA%B0%80-%EA%B2%B0%EA%B3%BC)
   + [최종평가 결과](https://github.com/SS-yong/FL_PCB_Defect_Detection_AI_Model/wiki/%EC%B5%9C%EC%A2%85%ED%8F%89%EA%B0%80-%EA%B2%B0%EA%B3%BC)
   + [최종평가 발표 순서](https://github.com/SS-yong/FL_PCB_Defect_Detection_AI_Model/wiki/%EC%B5%9C%EC%A2%85-%ED%8F%89%EA%B0%80-%EB%B0%9C%ED%91%9C-%EC%88%9C%EC%84%9C)
-  + [모델 개발 매뉴얼]
+  + [모델 개발 매뉴얼](https://github.com/SS-yong/FL_PCB_Defect_Detection_AI_Model/wiki/%EB%AA%A8%EB%8D%B8-%EA%B0%9C%EB%B0%9C-%EB%A7%A4%EB%89%B4%EC%96%BC)
   + [시연 영상]
   + [발표 영상]
